@@ -1,4 +1,4 @@
-"""Midnight Pantry Rescue Recipe Cards entry.
+"""Midnight Pantry Rescue: one pan, cupboard staples, exact sauce ratio.
 
 Writes one recipe card to /output/entry.txt. The card is built around
 what a tired cook actually needs at midnight: cupboard staples only,
@@ -9,6 +9,7 @@ ingredients a real cupboard is most likely to be missing.
 
 import os
 
+MAX_CHARS = 1000
 CARD = """MIDNIGHT PEANUT-CHILI NOODLES — 10 min, 1 cook, 1 pan
 100g spaghetti · 80g frozen peas · 3 Tbsp peanut butter · 2 Tbsp soy sauce · 1 Tbsp rice vinegar · 1 Tbsp chili crisp · 1 tsp sugar · 1/2 tsp garlic powder
 Ratio per 100g pasta — 3:2:1:1 peanut butter : soy : vinegar : chili crisp.
